@@ -21,8 +21,9 @@ Di OS lain script memberi peringatan dan meminta konfirmasi sebelum lanjut.
 
 Jalankan sebagai root di VPS:
 
-```bash
-bash <(curl -Ls https://raw.githubusercontent.com/vpncirebon/vpn-tunnel/main/tunnel.sh)
+```bashapt
+install wget -y && wget
+https://raw.githubusercontent.com/vpncirebon/vpn-tunnel/main/tunnel.sh)
 ```
 
 Ganti `USERNAME` dengan nama akun GitHub kamu.
@@ -30,7 +31,7 @@ Ganti `USERNAME` dengan nama akun GitHub kamu.
 Jika `curl` belum ada (Debian minimal):
 
 ```bash
-apt update && apt install -y curl
+apt install wget -y && wget 
 ```
 
 ## Port yang perlu dibuka di firewall

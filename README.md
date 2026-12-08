@@ -15,7 +15,7 @@ Installer menu interaktif untuk **SSH Tunnel** dan **Xray (VLESS)** di VPS Ubunt
 Jalankan sebagai root di VPS:
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/USERNAME/vpn-tunnel/main/tunnel.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/vpncirebon/vpn-tunnel/main/tunnel.sh)
 ```
 
 Ganti `USERNAME` dengan nama akun GitHub kamu.
@@ -23,7 +23,7 @@ Ganti `USERNAME` dengan nama akun GitHub kamu.
 Atau unduh dulu, lalu jalankan:
 
 ```bash
-curl -O https://raw.githubusercontent.com/USERNAME/vpn-tunnel/main/tunnel.sh
+curl -O https://raw.githubusercontent.com/vpncirebon/vpn-tunnel/main/tunnel.sh
 bash tunnel.sh
 ```
 

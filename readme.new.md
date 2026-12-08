@@ -22,7 +22,7 @@ Di OS lain script memberi peringatan dan meminta konfirmasi sebelum lanjut.
 Jalankan sebagai root di VPS:
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/USERNAME/vpn-tunnel/main/tunnel.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/vpncirebon/vpn-tunnel/main/tunnel.sh)
 ```
 
 Ganti `USERNAME` dengan nama akun GitHub kamu.

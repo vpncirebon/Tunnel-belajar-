@@ -1,0 +1,3 @@
+mkdir -p /var/www && cd /var/www
+git clone https://github.com/vpncirebon/REPO.git ppob
+cd ppob
